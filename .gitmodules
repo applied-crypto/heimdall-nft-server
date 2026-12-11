@@ -1,0 +1,4 @@
+[submodule "sfnft-libs"]
+	path = sfnft-libs
+	url = https://github.com/applied-crypto/sfnft-libs.git
+	branch = main

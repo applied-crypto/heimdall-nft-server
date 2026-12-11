@@ -1,0 +1,17 @@
+version: '3'
+
+services:
+  heimdall-nft-server:
+    restart: "no"
+    build:
+      context: .
+      dockerfile: ./heimdall_nft_server.dockerfile
+      
+    ports:
+      - "9797:9797"
+
+    command: cargo run --release
+    environment:
+        - HEIMDALL_RS_LIBS=/usr/lib/gcc/x86_64-linux-gnu/12/
+          
+    
